@@ -3,9 +3,9 @@ import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
-// GitHub Pages のプロジェクトページ（/nanairo/）で配信するため base を指定する
+// nanairo.kuroponzu.com というサブドメインのルートで配信する
 export default defineConfig({
-  base: '/nanairo/',
+  base: '/',
   plugins: [react(), tailwindcss()],
   test: {
     // 色の計算だけの lib のテストに jsdom の起動コストは掛けたくないので
